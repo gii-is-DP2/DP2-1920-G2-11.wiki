@@ -1,0 +1,101 @@
+## Descripción
+Se implementará un sistema web capaz de gestionar las vacunas y medicación de mascotas así como de un vademecum que permita saber la enfermedad del animal y su respectivo tratamiento.
+
+## Historias de usuario
+
+* **HU1**- Como propietario de mascotas quiero ver las enfermedades que pueden contraer mis mascotas para poder llevar un seguimiento. 
+  *  Caso positivo: Dado que la mascota del propietario puede contraer una enfermedad registrada para su especie, cuando el propietario realice una búsqueda de enfermedades para esa mascota entonces encontrará las de esa especie.
+  *  Caso negativo: Dado que el propietario puede registrar varias mascotas, cuando el propietario realice una búsqueda de las enfermedades de una mascota, entonces encontrará las enfermedades de otra especie.
+
+* **HU2**- Como propietario de mascotas quiero ver todas las medicinas que pueden inyectarse a mis mascotas para poder asegurar que se le aplicarán todas las que necesite.  
+  *  Caso positivo: Dado que el propietario de la mascota quiere ver todas las medicinas que se le pueden aplicar a su mascota, cuando el propietario realice una búsqueda entonces el propietario encontrará la lista de las medicinas que deberían de aplicarse.
+  *  Caso negativo: Dado que el propietario de la mascota quiere ver las medicinas que se les inyectará, cuando el propietario realice la búsqueda entonces encontrará las medicinas de otra especie.
+
+* **HU3** - Como propietario de mascotas quiero poder ver todas las medicinas que se le deberían haber aplicado hasta la fecha para asegurar que mi mascota esté sana. 
+  *  Caso positivo: Dado que el propietario de la mascota quiere ver todas las medicinas que se deberían aplicar hasta esa edad, cuando el propietario realice una búsqueda entonces el propietario encontrará la lista de las medicinas filtrada hasta determinada edad.
+  *  Caso negativo: Dado que el propietario de las mascota quiere ver las medicinas aplicadas hasta la fecha, cuando el propietario realice la búsqueda entonces encontrará una lista de medicinas sin filtrar por la edad.
+
+* **HU4** - Como propietario de mascotas quiero poder ver las medicinas aplicadas hasta la fecha para saber si mis mascotas están al día con sus medicinas. 
+  * Caso positivo: Dado que el propietario de la mascota quiere ver las medicinas aplicadas hasta la fecha, cuando el propietario realice una búsqueda entonces el propietario encontrará una lista de medicinas aplicadas.
+  * Caso negativo: Dado que el propietario de la mascota quiere ver las medicinas aplicadas hasta la fecha, cuando el propietario realice la búsqueda entonces el propietario encontrará una lista de medicinas que incluya algunas aún no aplicadas.
+
+* **HU5** - Como propietario de mascotas quiero poder acceder a cada enfermedad para poder conocer sus detalles. 
+  * Caso positivo: Dado que el propietario quiere acceder a los detalles de una enfermedad, cuando el propietario pinche en una enfermedad entonces el propietario podrá ver sus detalles.
+  * Caso negativo: Dado que el propietario quiere acceder a los detalles de una enfermedad, cuando el propietario pinche en una enfermedad entonces el propietario verá los detalles de otra enfermedad.
+
+* **HU6** - Como propietario de mascotas quiero poder acceder a cada medicina para poder conocer sus detalles. 
+  *  Caso positivo: Dado que el propietario quiere acceder a los detalles de una medicina, cuando el propietario pinche en una medicina entonces el propietario podrá ver sus detalles.
+  *  Caso negativo: Dado que el propietario quiere acceder a los detalles de una medicina, cuando el propietario pinche en una medicina entonces el propietario verá los detalles de otra medicina.
+
+* **HU7** - Como propietario 
+quiero saber si mi mascota tendrá reacciones alérgicas a alguna vacuna para no aplicarla.
+  * Caso positivo: Dado que el propietario quiere saber qué vacunas pueden provocar alergia a sus mascotas, cuando el propietario hace click en “Alergias a vacunas” entonces puede ver una lista con las vacunas incompatibles con su mascota.
+  * Caso negativo:Dado que el propietario quiere saber qué vacunas pueden provocar alergia a sus mascotas, cuando el propietario hace click en “Alergias a vacunas” entonces verá una lista con vacunas de todas las especies.
+
+* **HU8** - Como usuario quiero poder acceder a cada producto para poder ver sus detalles. 
+  * Caso positivo: Dado que el usuario quiere acceder a los detalles de un producto, cuando el usuario pinche en un producto entonces el usuario podrá ver sus detalles.
+  * Caso negativo: Dado que el usuario quiere acceder a los detalles de un producto, cuando el usuario pinche en un producto entonces el usuario verá los detalles de otro producto.
+
+* **HU9** - Como usuario 
+quiero listar todos los productos de un tipo concreto
+para poder comprarlo. 
+  * Caso positivo: Un usuario quiere ver todos los productos que entran como “juguetes”. El servidor devuelve una lista de todos los productos en la base de datos que corresponden al tipo “Juguetes”.
+  * Caso negativo: Un usuario quiere ver todos los productos que entran como “juguetes”. El servidor devuelve una lista de todos los productos en la base de datos que corresponden al tipo “Comida”.
+
+* **HU10** - Como usuario 
+quiero listar todas las clínicas que venden productos de un tipo concreto para poder comprarlos.
+  * Caso positivo: Un usuario quiere ver todas las clínicas que venden productos del tipo “juguetes”. El servidor devuelve una lista de todas las clínicas que venden productos en la base de datos que corresponden al tipo “Juguetes”.
+  * Caso negativo: Un usuario quiere ver todas las clínicas que venden productos del tipo “juguetes”. El servidor devuelve una lista de todas las clínicas que venden productos en la base de datos que corresponden al tipo “Comida”.
+
+* **HU11** - Como usuario 
+quiero ver los productos disponibles en la tienda de cada clínica 
+para comprar alguno
+  * Caso positivo: : Dado que el usuario quiere ver los productos de la clínica, cuando el usuario vaya a la pestaña “Productos” entonces el usuario podrá ver los productos con stock. 
+  * Caso negativo: Dado que el usuario quiere ver los productos de la clínica, cuando el usuario vaya a la pestaña “Productos” entonces el usuario verá los productos con stock de otra clínica.
+
+* **HU12** - Como usuario quiero utilizar un buscador para encontrar en qué clínicas hay un determinado producto
+  * Caso positivo: Dado que el usuario quiere buscar productos en clínicas, cuando el usuario utiliza el buscador entonces aparece en qué clínicas está disponible dicho producto.
+  * Caso negativo: Dado que el usuario quiere buscar productos en clínicas, cuando el usuario utiliza el buscador entonces aparecerán clínicas donde no hay stock de ese producto.
+
+* **HU13** - Como veterinario quiero añadir nuevas vacunas 
+para poder combatir nuevas enfermedades.
+  * Caso positivo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles de la vacuna entonces se añade correctamente sin ningún tipo de problema.
+  * Caso negativo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles de la vacuna entonces se produce un error al dejar en blanco un campo.
+
+* **HU14** - Como veterinario quiero modificar las vacunas para que no se queden obsoletas.
+  * Caso positivo: Dado que el administrador quiere añadir nuevos productos, cuando el administrador introduce los detalles del producto entonces se añade correctamente.
+  * Caso negativo: Dado que el administrador quiere añadir nuevos productos, cuando el administrador introduce los detalles del producto entonces se produce un error al dejar en blanco un campo.
+
+* **HU15** - Como administrador quiero modificar los productos en stock 
+para actualizarlos cuando sea necesario
+  * Caso positivo:Dado que el administrador quiere actualizar los productos, cuando el administrador introduce los detalles modificados del producto entonces el producto se reemplaza correctamente sin ningún tipo de problema.
+  * Caso negativo: Dado que el administrador quiere actualizar los productos, cuando el administrador introduce los detalles modificados erróneamente del producto entonces se produce un error al actualizarla.
+
+* **HU16** - Como administrador quiero añadir nuevos productos para venderlos.
+  * Caso positivo: Dado que el veterinario quiere actualizar las vacunas, cuando el veterinario introduce los detalles modificados de la vacuna entonces la vacuna se reemplaza correctamente sin ningún tipo de problema.
+  * Caso negativo: Dado que el veterinario quiere actualizar las vacunas, cuando el veterinario introduce los detalles modificados erróneamente de la vacuna entonces se produce un error al actualizarla.
+
+* **HU17** - Como administrador quiero listar todos los productos 
+para poder revisarlos.
+  * Caso positivo: Un administrador quiere ver todos los tipos de productos que hay. El servidor devuelve una lista de tipos de productos que hay.
+  * Caso negativo: Un administrador quiere ver todos los tipos de productos que hay. El servidor devuelve una lista de vacunas que hay.
+
+* **HU18** - Como administrador quiero eliminar los productos en stock 
+para descatalogarlos en caso necesario.
+  * Caso positivo: Dado que el administrador quiere eliminar productos, cuando el administrador hace click en el botón de eliminar entonces se elimina correctamente.
+  * Caso negativo: Dado que el administrador quiere eliminar productos, cuando el administrador hace click en el botón de eliminar entonces se produce un error que indica que ese producto no existe.
+
+* **HU19** - Como propietario quiero encontrar una medicina a partir de una enfermedad y un tipo de animal para poder aplicarla.
+  * Caso positivo: El propietario quiere saber a partir que vacuna necesita a partir de una enfermedad y un tipo de animal que tiene. Tras ponerla, la aplicación le redirige a la vacuna concreta.
+  * Caso negativo: El propietario quiere saber a partir que vacuna necesita a partir de una enfermedad y un tipo de animal que tiene. Tras ponerla, la aplicación le redirige a una lista de todas las vacunas que hay en la base de datos.
+
+* **HU20** - Como propietario quiero verificar en qué fecha y clínica se ha aplicado una vacuna a un animal que poseo para poder llevar un seguimiento.
+  * Caso positivo: Un propietario quiere ver en qué fecha y clínica se ha aplicado una vacuna a un animal. El servidor devuelve una fecha y clínica que corresponde al animal y vacuna.
+  * Caso negativo: Un propietario quiere ver en qué fecha y clínica se ha aplicado una vacuna a un animal. El servidor devuelve una fecha y clínica que corresponde a otro animal distinto.
+
+
+
+
+
+
+
