@@ -7,9 +7,9 @@ Se implementará un sistema web capaz de gestionar las vacunas y medicación de 
   *  Caso positivo: Como propietario de un hamster cuando haga click en ver las enfermedades de su especie encontraré que puede contraer un total de 5 enfermedades: "Ácaros y hongos", "Bronquitis", "Cola Mojada", "Estreñimiento" y "Cáncer".
   *  Caso negativo: Como propietario de un dragón de komodo cuando haga click en ver las enfermedades de su especie no encontraré ninguna al no estar registradas por ser una mascota poca común. (Saldrá un mensaje de ayuda indicando un correo para conseguir más información al respecto y obtener la ayudada necesaria).
 
-* **HU2**- Como propietario de mascotas quiero ver todas las medicinas que pueden inyectarse a mis mascotas para poder asegurar que se le aplicarán todas las que necesite.  
-  *  Caso positivo: Dado que el propietario de la mascota quiere ver todas las medicinas que se le pueden aplicar a su mascota, cuando el propietario realice una búsqueda entonces el propietario encontrará la lista de las medicinas que deberían de aplicarse.
-  *  Caso negativo: Dado que el propietario de la mascota quiere ver las medicinas que se les inyectará, cuando el propietario realice la búsqueda entonces encontrará las medicinas de otra especie.
+* **HU2**- Como propietario de mascotas quiero ver todas las vacunas que pueden inyectarse a mis mascotas para poder asegurar que se le aplicarán todas las necesarias.  
+  *  Caso positivo: Como propietario de un gato cuando haga click en ver las vacunas de la enfermedad "Inmunodeficiencia felina" encontraré que se le pueden aplicar un total de 3: "Vacuna", "Vacuna F2" y "Vacunote".
+  *  Caso negativo: Como propietario de una seroiente cuando haga click en ver las vacunas de la enfermedad "Blister" no encontraré ninguna al ser una enfermedad poco común o que no dispone de vacuna aún. (Saldrá un mensaje de ayuda indicando un correo para conseguir más información al respecto y obtener la ayudada necesaria).
 
 * **HU3** - Como propietario de mascotas quiero poder ver todas las medicinas que se le deberían haber aplicado hasta la fecha para asegurar que mi mascota esté sana. 
   *  Caso positivo: Dado que el propietario de la mascota quiere ver todas las medicinas que se deberían aplicar hasta esa edad, cuando el propietario realice una búsqueda entonces el propietario encontrará la lista de las medicinas filtrada hasta determinada edad.
