@@ -12,12 +12,12 @@ Se implementará un sistema web capaz de gestionar las vacunas y medicación de 
   *  Caso negativo: Como propietario de una serpiente cuando haga click en ver las vacunas de la enfermedad "Blister" no encontraré ninguna al ser una enfermedad poco común o que no dispone de vacuna aún. (Saldrá un mensaje de ayuda indicando un correo para conseguir más información al respecto y obtener la ayudada necesaria).
 
 * **HU3** - Como propietario de mascotas quiero poder acceder a cada enfermedad para poder conocer sus detalles. 
-  * Caso positivo: Como propietario de un perro cuando haga click en la enfermedad "Coronavirus" veré sus detalles: Nombre: "Coronavirus", causa: "Contacto con secreciones orales y fecales infectadas", síntomas: "Deshidratación, vómitos, diarrea" y gravedad: 1.
+  * Caso positivo: Como propietario de un perro cuando haga click en la enfermedad "Coronavirus" veré sus detalles: Nombre: "Coronavirus", causa: "Contacto con secreciones orales y fecales infectadas", síntomas: "Deshidratación, vómitos, diarrea" y gravedad: "1".
   * Caso negativo: Como propietario de un pájaro cuando haga click en la enfermedad "Pájaro Loco" no encontraré sus detalles al ser una enfermedad recién añadida la cual no ha sido detallada aún. (Saldrá un mensaje de ayuda indicando un correo para conseguir más información al respecto y obtener la ayudada necesaria).
 
-* **HU4** - Como propietario de mascotas quiero poder acceder a cada medicina para poder conocer sus detalles. 
-  *  Caso positivo: Dado que el propietario quiere acceder a los detalles de una medicina, cuando el propietario pinche en una medicina entonces el propietario podrá ver sus detalles.
-  *  Caso negativo: Dado que el propietario quiere acceder a los detalles de una medicina, cuando el propietario pinche en una medicina entonces el propietario verá los detalles de otra medicina.
+* **HU4** - Como propietario de mascotas quiero poder acceder a cada vacuna para poder conocer sus detalles. 
+  *  Caso positivo: Como propietario de un gato cuando haga click en la vacuna "Vacuna B" de la enfermedad "Conjuntivitis" veré sus detalles: Nombre: "Vacuna B", componentes: "A,S,D,F" y mes de aplicación: "6".
+  *  Caso negativo: Como propietario de un gato cuando haga click en la vacuna "Vacunote" de la enfermedad "Inmunodeficiencia felina" no encontraré sus detalles al ser una vacuna recién añadida la cual no ha sido detallada aún. (Saldrá un mensaje de ayuda indicando un correo para conseguir más información al respecto y obtener la ayudada necesaria).
 
 * **HU5** - Como propietario de mascotas quiero poder ver todas las medicinas que se le deberían haber aplicado hasta la fecha para asegurar que mi mascota esté sana. 
   *  Caso positivo: Dado que el propietario de la mascota quiere ver todas las medicinas que se deberían aplicar hasta esa edad, cuando el propietario realice una búsqueda entonces el propietario encontrará la lista de las medicinas filtrada hasta determinada edad.
