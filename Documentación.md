@@ -9,23 +9,23 @@ Se implementará un sistema web capaz de gestionar las vacunas y medicación de 
 
 * **HU2**- Como propietario de mascotas quiero ver todas las vacunas que pueden inyectarse a mis mascotas para poder asegurar que se le aplicarán todas las necesarias.  
   *  Caso positivo: Como propietario de un gato cuando haga click en ver las vacunas de la enfermedad "Inmunodeficiencia felina" encontraré que se le pueden aplicar un total de 3: "Vacuna", "Vacuna F2" y "Vacunote".
-  *  Caso negativo: Como propietario de una seroiente cuando haga click en ver las vacunas de la enfermedad "Blister" no encontraré ninguna al ser una enfermedad poco común o que no dispone de vacuna aún. (Saldrá un mensaje de ayuda indicando un correo para conseguir más información al respecto y obtener la ayudada necesaria).
+  *  Caso negativo: Como propietario de una serpiente cuando haga click en ver las vacunas de la enfermedad "Blister" no encontraré ninguna al ser una enfermedad poco común o que no dispone de vacuna aún. (Saldrá un mensaje de ayuda indicando un correo para conseguir más información al respecto y obtener la ayudada necesaria).
 
-* **HU3** - Como propietario de mascotas quiero poder ver todas las medicinas que se le deberían haber aplicado hasta la fecha para asegurar que mi mascota esté sana. 
+* **HU3** - Como propietario de mascotas quiero poder acceder a cada enfermedad para poder conocer sus detalles. 
+  * Caso positivo: Como propietario de un perro cuando haga click en la enfermedad "Coronavirus" veré sus detalles: Nombre: "Coronavirus", causa: "Contacto con secreciones orales y fecales infectadas", síntomas: "Deshidratación, vómitos, diarrea" y gravedad: 1.
+  * Caso negativo: Como propietario de un pájaro cuando haga click en la enfermedad "Pájaro Loco" no encontraré sus detalles al ser una enfermedad recién añadida la cual no ha sido detallada aún. (Saldrá un mensaje de ayuda indicando un correo para conseguir más información al respecto y obtener la ayudada necesaria).
+
+* **HU4** - Como propietario de mascotas quiero poder acceder a cada medicina para poder conocer sus detalles. 
+  *  Caso positivo: Dado que el propietario quiere acceder a los detalles de una medicina, cuando el propietario pinche en una medicina entonces el propietario podrá ver sus detalles.
+  *  Caso negativo: Dado que el propietario quiere acceder a los detalles de una medicina, cuando el propietario pinche en una medicina entonces el propietario verá los detalles de otra medicina.
+
+* **HU5** - Como propietario de mascotas quiero poder ver todas las medicinas que se le deberían haber aplicado hasta la fecha para asegurar que mi mascota esté sana. 
   *  Caso positivo: Dado que el propietario de la mascota quiere ver todas las medicinas que se deberían aplicar hasta esa edad, cuando el propietario realice una búsqueda entonces el propietario encontrará la lista de las medicinas filtrada hasta determinada edad.
   *  Caso negativo: Dado que el propietario de las mascota quiere ver las medicinas aplicadas hasta la fecha, cuando el propietario realice la búsqueda entonces encontrará una lista de medicinas sin filtrar por la edad.
 
-* **HU4** - Como propietario de mascotas quiero poder ver las medicinas aplicadas hasta la fecha para saber si mis mascotas están al día con sus medicinas. 
+* **HU6** - Como propietario de mascotas quiero poder ver las medicinas aplicadas hasta la fecha para saber si mis mascotas están al día con sus medicinas. 
   * Caso positivo: Dado que el propietario de la mascota quiere ver las medicinas aplicadas hasta la fecha, cuando el propietario realice una búsqueda entonces el propietario encontrará una lista de medicinas aplicadas.
   * Caso negativo: Dado que el propietario de la mascota quiere ver las medicinas aplicadas hasta la fecha, cuando el propietario realice la búsqueda entonces el propietario encontrará una lista de medicinas que incluya algunas aún no aplicadas.
-
-* **HU5** - Como propietario de mascotas quiero poder acceder a cada enfermedad para poder conocer sus detalles. 
-  * Caso positivo: Dado que el propietario quiere acceder a los detalles de una enfermedad, cuando el propietario pinche en una enfermedad entonces el propietario podrá ver sus detalles.
-  * Caso negativo: Dado que el propietario quiere acceder a los detalles de una enfermedad, cuando el propietario pinche en una enfermedad entonces el propietario verá los detalles de otra enfermedad.
-
-* **HU6** - Como propietario de mascotas quiero poder acceder a cada medicina para poder conocer sus detalles. 
-  *  Caso positivo: Dado que el propietario quiere acceder a los detalles de una medicina, cuando el propietario pinche en una medicina entonces el propietario podrá ver sus detalles.
-  *  Caso negativo: Dado que el propietario quiere acceder a los detalles de una medicina, cuando el propietario pinche en una medicina entonces el propietario verá los detalles de otra medicina.
 
 * **HU7** - Como propietario 
 quiero saber si mi mascota tendrá reacciones alérgicas a alguna vacuna para no aplicarla.
