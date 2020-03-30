@@ -4,8 +4,8 @@ Se implementará un sistema web capaz de gestionar las vacunas y medicación de 
 ## Historias de usuario
 
 * **HU1**- Como propietario de mascotas quiero ver las enfermedades que pueden contraer mis mascotas para poder llevar un seguimiento. 
-  *  Caso positivo: Dado que la mascota del propietario puede contraer una enfermedad registrada para su especie, cuando el propietario realice una búsqueda de enfermedades para esa mascota entonces encontrará las de esa especie.
-  *  Caso negativo: Dado que el propietario puede registrar varias mascotas, cuando el propietario realice una búsqueda de las enfermedades de una mascota, entonces encontrará las enfermedades de otra especie.
+  *  Caso positivo: Como propietario de un hamster cuando haga click en ver las enfermedades de su especie encontraré que puede contraer un total de 5 enfermedades: "Ácaros y hongos", "Bronquitis", "Cola Mojada", "Estreñimiento" y "Cáncer".
+  *  Caso negativo: Como propietario de un dragón de komodo cuando haga click en ver las enfermedades de su especie no encontraré ninguna al no estar registradas por ser una mascota poca común. (Saldrá un mensaje de ayuda indicando un correo para conseguir más información al respecto y obtener la ayudada necesaria).
 
 * **HU2**- Como propietario de mascotas quiero ver todas las medicinas que pueden inyectarse a mis mascotas para poder asegurar que se le aplicarán todas las que necesite.  
   *  Caso positivo: Dado que el propietario de la mascota quiere ver todas las medicinas que se le pueden aplicar a su mascota, cuando el propietario realice una búsqueda entonces el propietario encontrará la lista de las medicinas que deberían de aplicarse.
