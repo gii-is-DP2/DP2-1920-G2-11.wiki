@@ -32,26 +32,26 @@ quiero saber si mi mascota tendrá reacciones alérgicas a alguna vacuna para no
   * Caso positivo: Dado que el propietario quiere saber qué vacunas pueden provocar alergia a sus mascotas, cuando el propietario hace click en “Alergias a vacunas” entonces puede ver una lista con las vacunas incompatibles con su mascota.
   * Caso negativo:Dado que el propietario quiere saber qué vacunas pueden provocar alergia a sus mascotas, cuando el propietario hace click en “Alergias a vacunas” entonces verá una lista con vacunas de todas las especies.
 
-* **HU8** - Como usuario quiero poder acceder a cada producto para poder ver sus detalles. 
-  * Caso positivo: Dado que el usuario quiere acceder a los detalles de un producto, cuando el usuario pinche en un producto entonces el usuario podrá ver sus detalles.
-  * Caso negativo: Dado que el usuario quiere acceder a los detalles de un producto, cuando el usuario pinche en un producto entonces el usuario verá los detalles de otro producto.
+* **HU8** - Como usuario 
+quiero ver los productos disponibles en la tienda de cada clínica 
+para comprar alguno
+  * Caso positivo: : Dado que el usuario quiere ver los productos de la clínica, cuando el usuario vaya a la pestaña “Productos” entonces el usuario podrá ver los productos con stock. 
+  * Caso negativo: Dado que el usuario quiere ver los productos de la clínica, cuando el usuario vaya a la pestaña “Productos” entonces el usuario verá los productos con stock de otra clínica.
 
 * **HU9** - Como usuario 
-quiero listar todos los productos de un tipo concreto
-para poder comprarlo. 
-  * Caso positivo: Un usuario quiere ver todos los productos que entran como “juguetes”. El servidor devuelve una lista de todos los productos en la base de datos que corresponden al tipo “Juguetes”.
-  * Caso negativo: Un usuario quiere ver todos los productos que entran como “juguetes”. El servidor devuelve una lista de todos los productos en la base de datos que corresponden al tipo “Comida”.
+quiero poder ver los detalles de una clínica
+para tener información sobre ella. 
+  * Caso positivo: Un usuario quiere ver la información de la clínica Nervión. El servidor devuelve los datos de la clínica.
+  * Caso negativo: Un usuario quiere ver la información de la clínica Nervión. El servidor no devolverá nada porque no tiene datos.
 
 * **HU10** - Como usuario 
 quiero listar todas las clínicas que venden productos de un tipo concreto para poder comprarlos.
   * Caso positivo: Un usuario quiere ver todas las clínicas que venden productos del tipo “juguetes”. El servidor devuelve una lista de todas las clínicas que venden productos en la base de datos que corresponden al tipo “Juguetes”.
   * Caso negativo: Un usuario quiere ver todas las clínicas que venden productos del tipo “juguetes”. El servidor devuelve una lista de todas las clínicas que venden productos en la base de datos que corresponden al tipo “Comida”.
 
-* **HU11** - Como usuario 
-quiero ver los productos disponibles en la tienda de cada clínica 
-para comprar alguno
-  * Caso positivo: : Dado que el usuario quiere ver los productos de la clínica, cuando el usuario vaya a la pestaña “Productos” entonces el usuario podrá ver los productos con stock. 
-  * Caso negativo: Dado que el usuario quiere ver los productos de la clínica, cuando el usuario vaya a la pestaña “Productos” entonces el usuario verá los productos con stock de otra clínica.
+* **HU11** - Como usuario quiero poder acceder a cada producto para poder ver sus detalles. 
+  * Caso positivo: Dado que el usuario quiere acceder a los detalles de un producto, cuando el usuario pinche en un producto entonces el usuario podrá ver sus detalles.
+  * Caso negativo: Dado que el usuario quiere acceder a los detalles de un producto, cuando el usuario pinche en un producto entonces el usuario verá los detalles de otro producto.
 
 * **HU12** - Como usuario quiero utilizar un buscador para encontrar en qué clínicas hay un determinado producto
   * Caso positivo: Dado que el usuario quiere buscar productos en clínicas, cuando el usuario utiliza el buscador entonces aparece en qué clínicas está disponible dicho producto.
