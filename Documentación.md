@@ -74,16 +74,16 @@ para actualizarlos cuando sea necesario
 * **HU16** - Como administrador quiero añadir nuevos productos para venderlos.
   * Caso positivo: Dado que el veterinario quiere actualizar las vacunas, cuando el veterinario introduce los detalles modificados de la vacuna entonces la vacuna se reemplaza correctamente sin ningún tipo de problema.
   * Caso negativo: Dado que el veterinario quiere actualizar las vacunas, cuando el veterinario introduce los detalles modificados erróneamente de la vacuna entonces se produce un error al actualizarla.
+* **HU17** - Como administrador quiero eliminar los productos en stock 
+para descatalogarlos en caso necesario.
+  * Caso positivo: Dado que el administrador quiere eliminar productos, cuando el administrador hace click en el botón de eliminar entonces se elimina correctamente.
+  * Caso negativo: Dado que el administrador quiere eliminar productos, cuando el administrador hace click en el botón de eliminar entonces se produce un error que indica que ese producto no existe.
 
-* **HU17** - Como administrador quiero listar todos los productos 
+* **HU18** - Como administrador quiero listar todos los tipos de productos 
 para poder revisarlos.
   * Caso positivo: Un administrador quiere ver todos los tipos de productos que hay. El servidor devuelve una lista de tipos de productos que hay.
   * Caso negativo: Un administrador quiere ver todos los tipos de productos que hay. El servidor devuelve una lista de vacunas que hay.
 
-* **HU18** - Como administrador quiero eliminar los productos en stock 
-para descatalogarlos en caso necesario.
-  * Caso positivo: Dado que el administrador quiere eliminar productos, cuando el administrador hace click en el botón de eliminar entonces se elimina correctamente.
-  * Caso negativo: Dado que el administrador quiere eliminar productos, cuando el administrador hace click en el botón de eliminar entonces se produce un error que indica que ese producto no existe.
 
 * **HU19** - Como propietario quiero encontrar una medicina a partir de una enfermedad y un tipo de animal para poder aplicarla.
   * Caso positivo: El propietario quiere saber a partir que vacuna necesita a partir de una enfermedad y un tipo de animal que tiene. Tras ponerla, la aplicación le redirige a la vacuna concreta.
@@ -93,9 +93,7 @@ para descatalogarlos en caso necesario.
   * Caso positivo: Un propietario quiere ver en qué fecha y clínica se ha aplicado una vacuna a un animal. El servidor devuelve una fecha y clínica que corresponde al animal y vacuna.
   * Caso negativo: Un propietario quiere ver en qué fecha y clínica se ha aplicado una vacuna a un animal. El servidor devuelve una fecha y clínica que corresponde a otro animal distinto.
 
-
-
-
-
-
-
+* **HU21** - Como administrador quiero listar todas las medicinas
+para poder revisarlas.
+  * Caso positivo: Un administrador quiere ver todas las medicinas que hay. El servidor devuelve una lista de medicinas que hay.
+  * Caso negativo: Un dueño quiere ver todas las medicinas que hay. El servidor no devuelve nada porque no hay acceso permitido.
