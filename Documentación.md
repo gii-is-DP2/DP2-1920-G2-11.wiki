@@ -42,7 +42,7 @@ para comprar saber las clínicas que existen
 quiero poder ver los detalles de una clínica
 para tener información sobre ella. 
   * Caso positivo: Eduardo quiere ver la información de la clínica Nervión y el servidor devuelve la información de dicha clínica.
-  * Caso negativo: Eurídice quiere ver la información de la clínica Winston Pet Cares. El servidor no devolverá nada porque no tiene datos.
+  * Caso negativo: Eurídice quiere ver la información de la clínica Los Arcos. El servidor no devolverá nada porque no tiene datos.
 
 * **HU10** - Como usuario 
 quiero listar todos los productos de una clínica concreta para poder comprarlos.
