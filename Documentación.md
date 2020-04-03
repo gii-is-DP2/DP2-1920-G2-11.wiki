@@ -41,7 +41,7 @@ para comprar saber las clínicas que existen
 * **HU9** - Como usuario 
 quiero poder ver los detalles de una clínica
 para tener información sobre ella. 
-  * Caso positivo: Eduardo quiere ver la información de la clínica Nervión y el servidor devuelve la información de dicha clínica.
+  * Caso positivo: Eduardo quiere ver la información de la Veterinaria Nervión y el servidor devuelve la información de dicha clínica.
   * Caso negativo: Eurídice quiere ver la información de la clínica Los Arcos. El servidor no devolverá nada porque no tiene datos.
 
 * **HU10** - Como usuario 
@@ -49,9 +49,9 @@ quiero listar todos los productos de una clínica concreta para poder comprarlos
   * Caso positivo: Jean quiere ver todas los productos que venden en la clínica Nervión. El servidor devuelve los productos de la clínica.
   * Caso negativo: Claudio quiere ver todos los productos de la clínica Winston Pet Cares. El servidor no devuelve nada porque aún no dispone de información.
 
-* **HU11** - Como usuario quiero poder acceder a cada producto para poder ver sus detalles. 
-  * Caso positivo: Dado que Ambrosio quiere acceder a los detalles de Champú hidratante, cuando el usuario pinche en un producto entonces el usuario podrá ver sus detalles.
-  * Caso negativo: Dado que Carlos quiere acceder a los detalles de "Champú para gato", cuando el usuario pinche en el producto no verá ningún detalle.
+* **HU11** - Como usuario quiero poder acceder a un producto de una clínica para poder ver sus detalles. 
+  * Caso positivo: Dado que Ambrosio quiere acceder a los detalles de Champú hidratante de la Veterinaria Nervión, cuando el usuario pinche en un producto entonces el usuario podrá ver sus detalles.
+  * Caso negativo: Dado que Carlos quiere acceder a los detalles de "Champú para gato" de la Veterinaria Nervión, cuando el usuario pinche en el producto no verá ningún detalle.
 
 * **HU12** - Como usuario quiero utilizar un buscador para encontrar en qué clínicas hay un determinado producto
   * Caso positivo: Dado que el usuario quiere buscar productos en clínicas, cuando el usuario utiliza el buscador entonces aparece en qué clínicas está disponible dicho producto.
