@@ -90,8 +90,8 @@ para poder revisarlos.
   * Caso negativo: El propietario quiere saber a partir que vacuna necesita a partir de una enfermedad y un tipo de animal que tiene. Tras ponerla, la aplicación le redirige a una lista de todas las vacunas que hay en la base de datos.
 
 * **HU20** - Como propietario de mascotas quiero poder acceder a cada medicina para poder conocer sus detalles.
- * Caso positivo: Como propietario de un gato cuando haga click en la medicina "Medicina B" veré sus detalles: Nombre: "Medicina B", Componentes: "A", Mascota: "Gato", Enfermedad:"Conjuntivitis", Tratamiento:"Una cada 12 horas".
- * Caso negativo: Como propietario de un gato cuando haga click en la medicina "Medicina XXYYZZ" de la enfermedad no encontraré sus detalles al ser una medicina recién añadida la cual no ha sido detallada aún. (Saldrá un mensaje de ayuda indicando un correo para conseguir más información al respecto y obtener la ayudada necesaria).
+  * Caso positivo: Como propietario de un gato cuando haga click en la medicina "Medicina B" veré sus detalles: Nombre: "Medicina B", Componentes: "A", Mascota: "Gato", Enfermedad:"Conjuntivitis", Tratamiento:"Una cada 12 horas".
+  * Caso negativo: Como propietario de un gato cuando haga click en la medicina "Medicina XXYYZZ" de la enfermedad no encontraré sus detalles al ser una medicina recién añadida la cual no ha sido detallada aún. (Saldrá un mensaje de ayuda indicando un correo para conseguir más información al respecto y obtener la ayudada necesaria).
 
 * **HU21** - Como administrador quiero listar todas las medicinas
 para poder revisarlas.
