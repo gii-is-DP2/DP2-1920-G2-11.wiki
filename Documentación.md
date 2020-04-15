@@ -58,11 +58,15 @@ para poder combatir nuevas enfermedades.
   * Caso positivo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles de la vacuna entonces se añade correctamente sin ningún tipo de problema.
   * Caso negativo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles de la vacuna entonces se produce un error al dejar en blanco un campo.
 
-* **HU13** - Como veterinario quiero modificar las vacunas para que no se queden obsoletas.
-  * Caso positivo: Dado que el administrador quiere añadir nuevos productos, cuando el administrador introduce los detalles del producto entonces se añade correctamente.
-  * Caso negativo: Dado que el administrador quiere añadir nuevos productos, cuando el administrador introduce los detalles del producto entonces se produce un error al dejar en blanco un campo.
+* **HU13** - Como veterinario quiero eliminar las vacunas que están obsoletas.
+  * Caso positivo: Dado que el veterinario quiere eliminar la vacunaX que está obsoleta de la rabia,cuando pinche en el botón "delete" de dicha vacuna se eliminará.
+  * Caso negativo: Dado que el veterinario quiere eliminar la vacunaZ de otitis, ve que no aparece porque ya estaba borrada.
 
-* **HU14** - Como administrador quiero modificar los productos en stock 
+* **HU14** - Como veterinario quiero modificar las vacunas para que no se queden obsoletas.
+  * Caso positivo: Dado que el veterinario quiere modificar la vacuna A,pincha en la vacuna le da al botón "edit" hace la modificación correspondiente en los meses de dicha vacuna.
+  * Caso negativo:  Dado que el veterinario quiere modificar la vacuna KK, no aparece porque todavía no se a creado.
+
+* **HU15** - Como administrador quiero modificar los productos en stock 
 para actualizarlos cuando sea necesario
   * Caso positivo:Dado que el administrador quiere actualizar los productos, cuando el administrador introduce los detalles modificados del producto entonces el producto se reemplaza correctamente sin ningún tipo de problema.
   * Caso negativo: Dado que el administrador quiere actualizar los productos, cuando el administrador introduce los detalles modificados erróneamente del producto entonces se produce un error al actualizarla.
