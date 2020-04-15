@@ -53,20 +53,16 @@ quiero listar todos los productos de una clínica concreta para poder comprarlos
   * Caso positivo: Dado que Ambrosio quiere acceder a los detalles de Champú hidratante de la Veterinaria Nervión, cuando el usuario pinche en un producto entonces el usuario podrá ver sus detalles.
   * Caso negativo: Dado que Carlos quiere acceder a los detalles de "Champú para gato" de la Veterinaria Nervión, cuando el usuario pinche en el producto no verá ningún detalle.
 
-* **HU12** - Como usuario quiero utilizar un buscador para encontrar en qué clínicas hay un determinado producto
-  * Caso positivo: Dado que el usuario quiere buscar productos en clínicas, cuando el usuario utiliza el buscador entonces aparece en qué clínicas está disponible dicho producto.
-  * Caso negativo: Dado que el usuario quiere buscar productos en clínicas, cuando el usuario utiliza el buscador entonces aparecerán clínicas donde no hay stock de ese producto.
-
-* **HU13** - Como veterinario quiero añadir nuevas vacunas 
+* **HU12** - Como veterinario quiero añadir nuevas vacunas 
 para poder combatir nuevas enfermedades.
   * Caso positivo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles de la vacuna entonces se añade correctamente sin ningún tipo de problema.
   * Caso negativo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles de la vacuna entonces se produce un error al dejar en blanco un campo.
 
-* **HU14** - Como veterinario quiero modificar las vacunas para que no se queden obsoletas.
+* **HU13** - Como veterinario quiero modificar las vacunas para que no se queden obsoletas.
   * Caso positivo: Dado que el administrador quiere añadir nuevos productos, cuando el administrador introduce los detalles del producto entonces se añade correctamente.
   * Caso negativo: Dado que el administrador quiere añadir nuevos productos, cuando el administrador introduce los detalles del producto entonces se produce un error al dejar en blanco un campo.
 
-* **HU15** - Como administrador quiero modificar los productos en stock 
+* **HU14** - Como administrador quiero modificar los productos en stock 
 para actualizarlos cuando sea necesario
   * Caso positivo:Dado que el administrador quiere actualizar los productos, cuando el administrador introduce los detalles modificados del producto entonces el producto se reemplaza correctamente sin ningún tipo de problema.
   * Caso negativo: Dado que el administrador quiere actualizar los productos, cuando el administrador introduce los detalles modificados erróneamente del producto entonces se produce un error al actualizarla.
