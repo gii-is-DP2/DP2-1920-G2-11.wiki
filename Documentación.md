@@ -23,8 +23,8 @@ Se implementará un sistema web capaz de gestionar las vacunas y medicación de 
   *  Caso positivo: Como veterinario cuando haga click en "Create a sickness for a pet type" introduciré los siguientes datos de la enfermedad: Nombre: "Salmonelosis", causa: "Bacterias del género Salmonella", síntomas: "Asas intestinales rojas, hígado negro, diarrea de color verde amarillento, apatía" y gravedad: "2". Además seleccionaré el tipo como "bird". Cuando haga click en "Save Sickness" la enfermedad se creará correctamente.
   *  Caso negativo: Como veterinario cuando haga click en "Create a sickness for a pet type" introduciré los siguientes datos de la enfermedad: Nombre: " ", causa: "Bacterias del género Salmonella", síntomas: "Asas intestinales rojas, hígado negro, diarrea de color verde amarillento, apatía" y gravedad: " ". Además seleccionaré el tipo como "bird". Cuando haga click en "Save Sickness" se indicará que el nombre no puede estar vacío y la gravedad no puede ser nula.
 
-* **HU6** - Como propietario de mascotas quiero poder ver las medicinas aplicadas hasta la fecha para saber si mis mascotas están al día con sus medicinas. 
-  * Caso positivo: Dado que el propietario de la mascota quiere ver las medicinas aplicadas hasta la fecha, cuando el propietario realice una búsqueda entonces el propietario encontrará una lista de medicinas aplicadas.
+* **HU6** - Como veterinario quiero poder eliminar una enfermedad erradicada para mantener el listado actualizado. 
+  * Caso positivo: Como veterinario cuando haga click en "See Sicknesses" para una mascota de tipo "bird", encontraré una enfermedad llamada "Pájaro Loco"; al hacer click en "Delete" en la columna perteneciente a "Actions" la enfermedad será eliminada.
   * Caso negativo: Dado que el propietario de la mascota quiere ver las medicinas aplicadas hasta la fecha, cuando el propietario realice la búsqueda entonces el propietario encontrará una lista de medicinas que incluya algunas aún no aplicadas.
 
 * **HU7** - Como propietario 
