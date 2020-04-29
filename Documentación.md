@@ -47,7 +47,7 @@ para tener información sobre ella.
 * **HU10** - Como usuario 
 quiero listar todos los productos de una clínica concreta para poder comprarlos.
   * Caso positivo: Jean quiere ver todas los productos que venden en la clínica Nervión. El servidor devuelve los productos de la clínica.
-  * Caso negativo: Claudio quiere ver todos los productos de la clínica Los ARCOS. El servidor no devuelve nada porque aún no dispone de información.
+  * Caso negativo: Claudio quiere ver todos los productos de la clínica Los Arcos. El servidor no devuelve nada porque aún no dispone de información.
 
 * **HU11** - Como usuario quiero poder acceder a un producto de una clínica para poder ver sus detalles. 
   * Caso positivo: Dado que Ambrosio quiere acceder a los detalles de Champú hidratante de la Veterinaria Nervión, cuando el usuario pinche en un producto entonces el usuario podrá ver sus detalles.
