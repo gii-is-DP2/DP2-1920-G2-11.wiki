@@ -79,10 +79,10 @@ para descatalogarlos en caso necesario.
   * Caso positivo: Dado que el administrador quiere eliminar productos, cuando el administrador hace click en el botón de eliminar entonces se elimina correctamente.
   * Caso negativo: Dado que el administrador quiere eliminar productos, cuando el administrador hace click en el botón de eliminar entonces se produce un error que indica que ese producto no existe.
 
-* **HU18** - Como administrador quiero listar todos los tipos de productos 
-para poder revisarlos.
-  * Caso positivo: Un administrador quiere ver todos los tipos de productos que hay. El servidor devuelve una lista de tipos de productos que hay.
-  * Caso negativo: Un administrador quiere ver todos los tipos de productos que hay. El servidor devuelve una lista de vacunas que hay.
+* **HU18** - Como administrador quiero listar todas las medicinas
+para poder revisarlas.
+  * Caso positivo: Un administrador quiere ver todas las medicinas que hay. El servidor devuelve una lista de medicinas que hay.
+  * Caso negativo: Un dueño quiere ver todas las medicinas que hay. El servidor no devuelve nada porque no hay acceso permitido.
 
 
 * **HU19** - Como propietario quiero encontrar una medicina a partir de una enfermedad y un tipo de animal para poder aplicarla.
@@ -93,7 +93,3 @@ para poder revisarlos.
   * Caso positivo: Como propietario de un gato cuando haga click en la medicina "Medicina B" veré sus detalles: Nombre: "Medicina B", Componentes: "A", Mascota: "Gato", Enfermedad:"Conjuntivitis", Tratamiento:"Una cada 12 horas".
   * Caso negativo: Como propietario de un gato cuando haga click en la medicina "Medicina XXYYZZ" no encontraré sus detalles al ser una medicina recién añadida la cual no ha sido detallada aún. (Saldrá un mensaje de ayuda indicando un correo para conseguir más información al respecto y obtener la ayudada necesaria).
 
-* **HU21** - Como administrador quiero listar todas las medicinas
-para poder revisarlas.
-  * Caso positivo: Un administrador quiere ver todas las medicinas que hay. El servidor devuelve una lista de medicinas que hay.
-  * Caso negativo: Un dueño quiere ver todas las medicinas que hay. El servidor no devuelve nada porque no hay acceso permitido.
