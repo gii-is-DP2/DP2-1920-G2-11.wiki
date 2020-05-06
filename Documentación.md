@@ -60,7 +60,7 @@ para poder combatir nuevas enfermedades.
 
 * **HU13** - Como veterinario quiero eliminar las vacunas que están obsoletas.
   * Caso positivo: Dado que el veterinario quiere eliminar la vacuna X que está obsoleta de la rabia, cuando pinche en el botón "delete" de dicha vacuna se eliminará.
-  * Caso negativo: Dado que el veterinario quiere eliminar la Vacuna Z, ve que no aparece porque ya estaba borrada (poner url) 
+  * Caso negativo: Dado que el veterinario quiere eliminar la Vacuna Z, no lo borra porque no existe (poner url) 
 
 * **HU14** - Como veterinario quiero modificar las vacunas para que no se queden obsoletas.
   * Caso positivo: Dado que el veterinario quiere modificar la vacuna A, pincha en la vacuna le da al botón "edit" hace la modificación correspondiente en los meses de dicha vacuna.
