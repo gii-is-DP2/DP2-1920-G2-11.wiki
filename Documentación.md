@@ -36,7 +36,7 @@ quiero saber si mi mascota tendrá reacciones alérgicas a alguna vacuna para no
 quiero ver la lista de clínicas 
 para comprar saber las clínicas que existen
   * Caso positivo: Dado que Paco quiere ver una lista de todas las clínicas, cuando  vaya a la pestaña “Clinics” entonces el usuario podrá ver los detalles del producto. 
-  * Caso negativo: Dado que Sandro quiere ver todas las clínicas, cuando vaya a la pestaña “Clinics” entonces no verá ninguna porque aún no se ha registrado ninguna en la base de datos.
+  * Caso negativo: Dado que un asuario sin autenticar, cuando vaya a la pestaña “Clinics” entonces no podrá verlas porque no tiene permisos.
 
 * **HU9** - Como usuario 
 quiero poder ver los detalles de una clínica
