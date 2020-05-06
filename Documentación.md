@@ -35,19 +35,19 @@ quiero saber si mi mascota tendrá reacciones alérgicas a alguna vacuna para no
 * **HU8** - Como usuario 
 quiero ver la lista de clínicas 
 para comprar saber las clínicas que existen
-  * Caso positivo: Dado que Paco quiere ver una lista de todas las clínicas, cuando  vaya a la pestaña “Clínicas” entonces el usuario podrá ver los detalles del producto. 
-  * Caso negativo: Dado que Sandro quiere ver todas las clínicas, cuando vaya a la pestaña “Clinicas” entonces no verá ninguna porque aún no se ha registrado ninguna en la base de datos.
+  * Caso positivo: Dado que Paco quiere ver una lista de todas las clínicas, cuando  vaya a la pestaña “Clinics” entonces el usuario podrá ver los detalles del producto. 
+  * Caso negativo: Dado que Sandro quiere ver todas las clínicas, cuando vaya a la pestaña “Clinics” entonces no verá ninguna porque aún no se ha registrado ninguna en la base de datos.
 
 * **HU9** - Como usuario 
 quiero poder ver los detalles de una clínica
 para tener información sobre ella. 
   * Caso positivo: Eduardo quiere ver la información de la Veterinaria Nervión y el servidor devuelve la información de dicha clínica.
-  * Caso negativo: Eurídice quiere ver la información de la clínica Los Arcos. El servidor no devolverá nada porque no tiene datos.
+  * Caso negativo: Claudio quiere ver todos los productos de la clínica Los Arcos. El servidor solo devuelve el nombre porque aún no dispone de más información.
 
 * **HU10** - Como usuario 
-quiero listar todos los productos de una clínica concreta para poder comprarlos.
+quiero listar todos los productos de una clínica concreta para poder ver si hay un producto que estoy buscando.
   * Caso positivo: Jean quiere ver todas los productos que venden en la clínica Nervión. El servidor devuelve los productos de la clínica.
-  * Caso negativo: Claudio quiere ver todos los productos de la clínica Los Arcos. El servidor no devuelve nada porque aún no dispone de información.
+  * Caso negativo: Claudio quiere ver todos los productos de la clínica Los Arcos. El servidor devuelve una lista vacía.
 
 * **HU11** - Como usuario quiero poder acceder a un producto de una clínica para poder ver sus detalles. 
   * Caso positivo: Dado que Ambrosio quiere acceder a los detalles de Champú hidratante de la Veterinaria Nervión, cuando el usuario pinche en un producto entonces el usuario podrá ver sus detalles.
@@ -59,12 +59,12 @@ para poder combatir nuevas enfermedades.
   * Caso negativo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles de la vacuna entonces se produce un error al dejar en blanco un campo.
 
 * **HU13** - Como veterinario quiero eliminar las vacunas que están obsoletas.
-  * Caso positivo: Dado que el veterinario quiere eliminar la vacunaX que está obsoleta de la rabia,cuando pinche en el botón "delete" de dicha vacuna se eliminará.
-  * Caso negativo: Dado que el veterinario quiere eliminar la vacunaZ de otitis, ve que no aparece porque ya estaba borrada.
+  * Caso positivo: Dado que el veterinario quiere eliminar la vacuna X que está obsoleta de la rabia, cuando pinche en el botón "delete" de dicha vacuna se eliminará.
+  * Caso negativo: Dado que el veterinario quiere eliminar la Vacuna Z, ve que no aparece porque ya estaba borrada (poner url) 
 
 * **HU14** - Como veterinario quiero modificar las vacunas para que no se queden obsoletas.
-  * Caso positivo: Dado que el veterinario quiere modificar la vacuna A,pincha en la vacuna le da al botón "edit" hace la modificación correspondiente en los meses de dicha vacuna.
-  * Caso negativo:  Dado que el veterinario quiere modificar la vacuna KK, no aparece porque todavía no se a creado.
+  * Caso positivo: Dado que el veterinario quiere modificar la vacuna A, pincha en la vacuna le da al botón "edit" hace la modificación correspondiente en los meses de dicha vacuna.
+  * Caso negativo:  Dado que el veterinario quiere modificar la vacuna B con campos incorrectos y no grabará los cambios en el sistema.
 
 * **HU15** - Como administrador quiero modificar los productos en stock 
 para actualizarlos cuando sea necesario
