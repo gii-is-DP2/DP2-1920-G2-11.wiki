@@ -51,7 +51,7 @@ quiero listar todos los productos de una clínica concreta para poder ver si hay
 
 * **HU11** - Como usuario quiero poder acceder a un producto de una clínica para poder ver sus detalles. 
   * Caso positivo: Dado que Ambrosio quiere acceder a los detalles de Champú hidratante de la Veterinaria Nervión, cuando el usuario pinche en un producto entonces el usuario podrá ver sus detalles.
-  * Caso negativo: Dado que Carlos quiere acceder a los detalles de "Champú para gato" de la Veterinaria Nervión, cuando el usuario pinche en el producto no verá ningún detalle.
+  * Caso negativo: Dado que Carlos quiere acceder a los detalles de "Champú para gato" de la Veterinaria Nervión, cuando el usuario pinche en el producto sólo verá el nombre.
 
 * **HU12** - Como veterinario quiero añadir nuevas vacunas 
 para poder combatir nuevas enfermedades.
