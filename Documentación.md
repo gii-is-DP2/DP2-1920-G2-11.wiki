@@ -33,38 +33,37 @@ quiero saber si mi mascota tendrá reacciones alérgicas a alguna vacuna para no
   * Caso negativo: Dado que el propietario quiere saber qué vacunas pueden provocar alergia a sus mascotas, cuando el propietario hace click en “Alergias a vacunas” entonces verá una lista con vacunas de todas las especies.
 
 * **HU8** - Como usuario 
-quiero ver la lista de clínicas 
-para comprar saber las clínicas que existen
-  * Caso positivo: Dado que Paco quiere ver una lista de todas las clínicas, cuando  vaya a la pestaña “Clinics” entonces el usuario podrá ver los detalles del producto. 
-  * Caso negativo: Dado que un asuario sin autenticar, cuando vaya a la pestaña “Clinics” entonces no podrá verlas porque no tiene permisos.
-
-* **HU9** - Como usuario 
 quiero poder ver los detalles de una clínica
 para tener información sobre ella. 
   * Caso positivo: Eduardo quiere ver la información de la Veterinaria Nervión y el servidor devuelve la información de dicha clínica.
   * Caso negativo: Claudio quiere ver todos los productos de la clínica Los Arcos. El servidor solo devuelve el nombre porque aún no dispone de más información.
 
-* **HU10** - Como usuario 
+* **HU9** - Como usuario 
 quiero listar todos los productos de una clínica concreta para poder ver si hay un producto que estoy buscando.
   * Caso positivo: Jean quiere ver todas los productos que venden en la clínica Nervión. El servidor devuelve los productos de la clínica.
   * Caso negativo: Claudio quiere ver todos los productos de la clínica Los Arcos. El servidor devuelve una lista vacía.
 
-* **HU11** - Como usuario quiero poder acceder a un producto de una clínica para poder ver sus detalles. 
+* **HU10** - Como usuario quiero poder acceder a un producto de una clínica para poder ver sus detalles. 
   * Caso positivo: Dado que Ambrosio quiere acceder a los detalles de Champú hidratante de la Veterinaria Nervión, cuando el usuario pinche en un producto entonces el usuario podrá ver sus detalles.
   * Caso negativo: Dado que Carlos quiere acceder a los detalles de "Champú para gato" de la Veterinaria Winston Pet Cares, cuando el usuario pinche en el producto sólo verá el nombre.
 
-* **HU12** - Como veterinario quiero añadir nuevas vacunas 
+* **HU11** - Como veterinario quiero añadir nuevas vacunas 
 para poder combatir nuevas enfermedades.
   * Caso positivo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles de la vacuna entonces se añade correctamente sin ningún tipo de problema.
   * Caso negativo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles de la vacuna entonces se produce un error al dejar en blanco un campo.
 
-* **HU13** - Como veterinario quiero eliminar las vacunas que están obsoletas.
+* **HU12** - Como veterinario quiero eliminar las vacunas que están obsoletas.
   * Caso positivo: Dado que el veterinario quiere eliminar la vacuna X que está obsoleta de la rabia, cuando pinche en el botón "delete" de dicha vacuna se eliminará.
   * Caso negativo: Dado que el veterinario quiere eliminar la Vacuna Z, no lo borra porque no existe (poner url) 
 
-* **HU14** - Como veterinario quiero modificar las vacunas para que no se queden obsoletas.
+* **HU13** - Como veterinario quiero modificar las vacunas para que no se queden obsoletas.
   * Caso positivo: Dado que el veterinario quiere modificar la vacuna A, pincha en la vacuna le da al botón "edit" hace la modificación correspondiente en los meses de dicha vacuna.
   * Caso negativo:  Dado que el veterinario quiere modificar la vacuna B con campos incorrectos y no grabará los cambios en el sistema.
+
+* **HU14** - Como administrador quiero poner eliminar clínicas para tener el listado actualizado.
+  * Caso positivo: Dado que el administrador quiere eliminar la Vacuna A cuando le de clic en el botón delete, se borrara dicha vacuna.
+  * Caso negativo: El administrador cuando introduzca una url de borrado para una vacuna cuya id es inexistente como ésta: "-----------ponerlo aquí--------", no se eliminará ninguna vacuna al no existir id.
+
 
 * **HU15** - Como administrador quiero modificar los productos en stock 
 para actualizarlos cuando sea necesario
