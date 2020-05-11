@@ -32,18 +32,18 @@ quiero saber si mi mascota tendrá reacciones alérgicas a alguna vacuna para no
   * Caso positivo: Dado que el propietario quiere saber qué vacunas pueden provocar alergia a sus mascotas, cuando el propietario hace click en “Alergias a vacunas” entonces puede ver una lista con las vacunas incompatibles con su mascota.
   * Caso negativo: Dado que el propietario quiere saber qué vacunas pueden provocar alergia a sus mascotas, cuando el propietario hace click en “Alergias a vacunas” entonces verá una lista con vacunas de todas las especies.
 
-* **HU8** - Como usuario 
+* **HU8** - Como propietario
 quiero poder ver los detalles de una clínica
 para tener información sobre ella. 
   * Caso positivo: Eduardo quiere ver la información de la Veterinaria Nervión y el servidor devuelve la información de dicha clínica.
   * Caso negativo: Claudio quiere ver todos los detalles de la clínica Los Arcos. El servidor devuelve el nombre porque  no dispone de información.
 
-* **HU9** - Como usuario 
+* **HU9** - Como propietario 
 quiero listar todos los productos de una clínica concreta para poder ver si hay un producto que estoy buscando.
   * Caso positivo: Jean quiere ver todas los productos que venden en la clínica Nervión. El servidor devuelve los productos de la clínica.
   * Caso negativo: Claudio quiere ver todos los productos de la clínica Los Arcos. El servidor devuelve una página que indica que no dispone de productos.
 
-* **HU10** - Como usuario quiero poder acceder a un producto de una clínica para poder ver sus detalles. 
+* **HU10** - Como propietario quiero poder acceder a un producto de una clínica para poder ver sus detalles. 
   * Caso positivo: Dado que Ambrosio quiere acceder a los detalles de Champú hidratante de la Veterinaria Nervión, cuando el usuario pinche en un producto entonces el usuario podrá ver sus detalles.
   * Caso negativo: Dado que Carlos quiere acceder a los detalles de "Champú para gato" de la Veterinaria Winston Pet Cares, cuando el usuario pinche en el producto sólo verá el nombre.
 
