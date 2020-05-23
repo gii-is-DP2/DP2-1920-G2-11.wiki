@@ -60,10 +60,9 @@ para poder combatir nuevas enfermedades.
   * Caso positivo: Dado que el veterinario quiere modificar la vacuna A, pincha en la vacuna le da al botón "edit" hace la modificación correspondiente en los meses de dicha vacuna.
   * Caso negativo:  Dado que el veterinario quiere modificar la vacuna B con campos incorrectos y no grabará los cambios en el sistema.
 
-* **HU14** - Como administrador quiero añadir nuevas clínicas para ......
-  * Caso positivo: Dado que el administrador quiere añadir la clinica Banani cuando le de clic en el botón create y rellene los campos de está clinica le dará al botón save y se guardará.
-  * Caso negativo:  Dado que el administrador quiere añadir una clinica cuando rellene mal alguno de los detalles se producirá un error y no se podrá agregar. 
-
+* **HU14** - Como administrador quiero añadir nuevas clínicas para mantener el listado actualizado.
+  * Caso positivo: Dado que el administrador quiere añadir la clinica Banani cuando le de clic en el botón "create" y rellene los detalles se guardará correctamente.
+  * Caso negativo:  Dado que el administrador quiere añadir una clinica cuando deje vacio el campo nombre no se guardará
 
 * **HU15** - Como administrador quiero modificar los productos en stock 
 para actualizarlos cuando sea necesario
