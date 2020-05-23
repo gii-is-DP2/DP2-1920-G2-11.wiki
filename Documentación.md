@@ -60,9 +60,9 @@ para poder combatir nuevas enfermedades.
   * Caso positivo: Dado que el veterinario quiere modificar la vacuna A, pincha en la vacuna le da al botón "edit" hace la modificación correspondiente en los meses de dicha vacuna.
   * Caso negativo:  Dado que el veterinario quiere modificar la vacuna B con campos incorrectos y no grabará los cambios en el sistema.
 
-* **HU14** - Como administrador quiero poner eliminar clínicas para tener el listado actualizado.
-  * Caso positivo: Dado que el administrador quiere eliminar la Vacuna A cuando le de clic en el botón delete, se borrara dicha vacuna.
-  * Caso negativo: El administrador cuando introduzca una url de borrado para una vacuna cuya id es inexistente como ésta: "-----------ponerlo aquí--------", no se eliminará ninguna vacuna al no existir id.
+* **HU14** - Como administrador quiero añadir nuevas clínicas.
+  * Caso positivo: Dado que el administrador quiere añadir la clinica Banani cuando le de clic en el botón create y rellene los campos de está clinica le dará al botón save y se guardará.
+  * Caso negativo:  -----------ponerlo aquí--------"
 
 
 * **HU15** - Como administrador quiero modificar los productos en stock 
