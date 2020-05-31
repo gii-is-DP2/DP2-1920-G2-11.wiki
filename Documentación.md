@@ -78,12 +78,13 @@ para descatalogarlos en caso necesario.
   * Caso negativo: Dado que el administrador quiere eliminar productos, cuando el administrador hace click en el botón de eliminar entonces se produce un error que indica que ese producto no existe.
 
 * **HU18** - Como propietario de mascotas quiero encontrar una medicina a partir de una enfermedad y un tipo de animal para poder aplicarla.
-  * Caso positivo: Un propietario quiere saber que medicina necesita un gato para la otitis, cuando selecciona gato y otitis y hace clic en "Ir" aparece una lista que contiene la Medicina A.
-  * Caso negativo: Un propietario quiere saber que medicina necesita una serpiente para la septicemia, cuando selecciona ambos y hace clic en "Ir" aparece la lista completa de medicinas y un mensaje que indica "Esta combinación no existe en el servidor. Elija otra diferente".
+  * Caso positivo: Un propietario quiere saber que medicina necesita un gato para la otitis, cuando selecciona "Gato" y 
+"Otitis" y hace clic en "Ir" aparece una lista que contiene "Medicina A".
+  * Caso negativo: Un propietario quiere saber que medicina necesita una serpiente para la septicemia, cuando selecciona "Serpiente" y "Septicemia" y hace clic en "Ir" un mensaje que indica "Esta combinación no existe en el servidor. Elija otra diferente", seguido de "A continuación se muestra la lista completa.".
 
 * **HU19** - Como propietario de mascotas quiero acceder a una medicina y ver sus detalles, incluyendo los componentes y el tratamiento indicado, para conocer como debo aplicarla.
-  * Caso positivo: Un propietario quiere ver la información de la Medicina A con id 1, aparece el registro "Medicina A" con componentes: "Componente A" y Tratamiento: "1 cada 8 horas".
-  * Caso negativo: Un propietario intenta ver la información de una Medicina inexistente en el sistema con el id "50", aparece un mensaje de error: "Esta medicina no existe en el servidor" seguido de "Pulse aquí para volver a la lista completa.".
+  * Caso positivo: Un propietario quiere ver la información de la "Medicina A" con id "1", aparece el registro "Medicina A" con componentes: "Componente A" y Tratamiento: "1 cada 8 horas".
+  * Caso negativo: Un propietario intenta ver la información de una Medicina inexistente en el sistema con el id "50", aparece un mensaje de error: "Esta medicina no existe en el servidor" seguido de "Pulse aquí para volver a la lista completa." con un enlace a la lista completa de medicinas.
 
 * **HU20** - Como administrador quiero poder acceder a la lista completa de medicinas para poder revisarlas.
   * Caso positivo: Un administrador quiere ver la lista completa de medicinas, al pulsar en "Medicinas" aparece una lista con todos las medicinas disponibles en el servidor.
