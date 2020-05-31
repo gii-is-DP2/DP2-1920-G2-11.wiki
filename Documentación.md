@@ -77,17 +77,14 @@ para descatalogarlos en caso necesario.
   * Caso positivo: Dado que el administrador quiere eliminar productos, cuando el administrador hace click en el botón de eliminar entonces se elimina correctamente.
   * Caso negativo: Dado que el administrador quiere eliminar productos, cuando el administrador hace click en el botón de eliminar entonces se produce un error que indica que ese producto no existe.
 
-* **HU18** - Como administrador quiero listar todas las medicinas
-para poder revisarlas.
-  * Caso positivo: Un administrador quiere ver todas las medicinas que hay. El servidor devuelve una lista de medicinas que hay.
-  * Caso negativo: Un dueño quiere ver todas las medicinas que hay. El servidor no devuelve nada porque no hay acceso permitido.
+* **HU18** - Como propietario de mascotas quiero encontrar una medicina a partir de una enfermedad y un tipo de animal para poder aplicarla.
+  * Caso positivo: Un propietario quiere saber que medicina necesita un gato para la otitis, cuando selecciona gato y otitis y hace clic en "Ir" aparece una lista que contiene la Medicina A.
+  * Caso negativo: Un propietario quiere saber que medicina necesita una serpiente para la septicemia, cuando selecciona ambos y hace clic en "Ir" aparece la lista completa de medicinas y un mensaje que indica "Esta combinación no existe en el servidor. Elija otra diferente".
 
+* **HU19** - Como propietario de mascotas quiero acceder a una medicina y ver sus detalles, incluyendo los componentes y el tratamiento indicado, para conocer como debo aplicarla.
+  * Caso positivo: Un propietario quiere ver la información de la Medicina A con id 1, aparece el registro "Medicina A" con componentes: "Componente A" y Tratamiento: "1 cada 8 horas".
+  * Caso negativo: Un propietario intenta ver la información de una Medicina inexistente en el sistema con el id "50", aparece un mensaje de error: "Esta medicina no existe en el servidor" seguido de "Pulse aquí para volver a la lista completa.".
 
-* **HU19** - Como propietario quiero encontrar una medicina a partir de una enfermedad y un tipo de animal para poder aplicarla.
-  * Caso positivo: El propietario quiere saber a partir que vacuna necesita a partir de una enfermedad y un tipo de animal que tiene. Tras ponerla, la aplicación le redirige a la vacuna concreta.
-  * Caso negativo: El propietario quiere saber a partir que vacuna necesita a partir de una enfermedad y un tipo de animal que tiene. Tras ponerla, la aplicación le redirige a una lista de todas las vacunas que hay en la base de datos.
-
-* **HU20** - Como propietario de mascotas quiero poder acceder a cada medicina para poder conocer sus detalles.
-  * Caso positivo: Como propietario de un gato cuando haga click en la medicina "Medicina B" veré sus detalles: Nombre: "Medicina B", Componentes: "A", Mascota: "Gato", Enfermedad:"Conjuntivitis", Tratamiento:"Una cada 12 horas".
-  * Caso negativo: Como propietario de un gato cuando haga click en la medicina "Medicina XXYYZZ" no encontraré sus detalles al ser una medicina recién añadida la cual no ha sido detallada aún. (Saldrá un mensaje de ayuda indicando un correo para conseguir más información al respecto y obtener la ayudada necesaria).
-
+* **HU20** - Como administrador quiero poder acceder a la lista completa de medicinas para poder revisarlas.
+  * Caso positivo: Un administrador quiere ver la lista completa de medicinas, al pulsar en "Medicinas" aparece una lista con todos las medicinas disponibles en el servidor.
+  * Caso negativo: Un usuario diferente al administrador quiere acceder a la lista completa de medicinas, no aparece de ningún enlace que le derive a la lista de "Medicinas" de un administrador.
