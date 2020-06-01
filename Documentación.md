@@ -27,8 +27,7 @@ Se implementará un sistema web capaz de gestionar las vacunas y medicación de 
   * Caso positivo: Como veterinario cuando haga click en "See Sicknesses" para una mascota de tipo "dog", encontraré una enfermedad llamada "Moquillo"; al hacer click en "Delete" en la columna perteneciente a "Actions" la enfermedad será eliminada.
   * Caso negativo: Como veterinario cuando introduzca una url de borrado para una enfermedad cuya id es inexistente como ésta: "http://localhost:8080/owners/*/pets/*/sicknesses/delete/40", no se eliminará ninguna enfermedad al no existir id.
 
-* **HU7** - Como propietario 
-quiero saber si mi mascota tendrá reacciones alérgicas a alguna vacuna para no aplicarla.
+* **HU7** - Como veterinario quiero poder modificar los datos de una enfermedad para mantenerla actualizada.
   * Caso positivo: Dado que el propietario quiere saber qué vacunas pueden provocar alergia a sus mascotas, cuando el propietario hace click en “Alergias a vacunas” entonces puede ver una lista con las vacunas incompatibles con su mascota.
   * Caso negativo: Dado que el propietario quiere saber qué vacunas pueden provocar alergia a sus mascotas, cuando el propietario hace click en “Alergias a vacunas” entonces verá una lista con vacunas de todas las especies.
 
