@@ -66,17 +66,16 @@ para poder combatir nuevas enfermedades.
 
 * **HU15** - Como administrador quiero modificar los productos en stock 
 para actualizarlos cuando sea necesario
-  * Caso positivo:Dado que el administrador quiere actualizar los productos, cuando el administrador introduce los detalles modificados del producto entonces el producto se reemplaza correctamente sin ningún tipo de problema.
-  * Caso negativo: Dado que el administrador quiere actualizar los productos, cuando el administrador introduce los detalles modificados erróneamente del producto entonces se produce un error al actualizarla.
+  * Caso positivo:Dado que el administrador quiere actualizar los productos, cuando el administrador introduce el nuevo nombre de un producto como "producto cambiado", el sistema lo modifica como su nuevo nombre de forma correcta.
+  * Caso negativo: Dado que el administrador quiere actualizar los productos, cuando el administrador introduce el nuevo nombre de un producto como un nombre vacío, el sistema no lo modifica ya que es necesario que el nombre no esté vacío.
 
 * **HU16** - Como administrador quiero añadir nuevos productos para venderlos.
-  * Caso positivo: Dado que el veterinario quiere actualizar las vacunas, cuando el veterinario introduce los detalles modificados de la vacuna entonces la vacuna se reemplaza correctamente sin ningún tipo de problema.
-  * Caso negativo: Dado que el veterinario quiere actualizar las vacunas, cuando el veterinario introduce los detalles modificados erróneamente de la vacuna entonces se produce un error al actualizarla.
+  * Caso positivo: Dado que el veterinario quiere crear un producto llamado "Producto X", éste lo introduce en el programa por el form, con "descripción X" y el resto de datos correctos. El programa lo guarda sin problemas.
+  * Caso negativo: Dado que el veterinario quiere crear un producto llamado "Producto X", éste lo introduce en el programa por el form, con "descripción X", pero con una cantidad de stock negativa, algo que no es posible. El programa no permite el guardado porque no cumple los requisitos.
 * **HU17** - Como administrador quiero eliminar los productos en stock 
 para descatalogarlos en caso necesario.
-  * Caso positivo: Dado que el administrador quiere eliminar productos, cuando el administrador hace click en el botón de eliminar entonces se elimina correctamente.
-  * Caso negativo: Dado que el administrador quiere eliminar productos, cuando el administrador hace click en el botón de eliminar entonces se produce un error que indica que ese producto no existe.
-
+  * Caso positivo: Dado que el administrador quiere eliminar un producto normal con id 1, cuando el administrador hace click en el botón de eliminar entonces se elimina correctamente.
+  * Caso negativo: Dado que el administrador quiere eliminar un producto que no existe como con id 111 (hay 10 productos, por lo que el 111 no corresponde a ningún producto) cuando el administrador hace click en el botón de eliminar entonces se produce un error que indica que ese producto no existe.
 * **HU18** - Como propietario de mascotas quiero encontrar una medicina a partir de una enfermedad y un tipo de animal para poder aplicarla.
   * Caso positivo: Un propietario quiere saber que medicina necesita un gato para la otitis, cuando selecciona "Gato" y 
 "Otitis" y hace clic en "Ir" aparece una lista que contiene "Medicina A".
