@@ -24,7 +24,7 @@ Se implementará un sistema web capaz de gestionar las vacunas y medicación de 
   *  Caso negativo: Como veterinario cuando haga click en "Create a sickness for a pet type" introduciré los siguientes datos de la enfermedad: Nombre: " ", causa: "Cause 1", síntomas: "Symptom 1" y gravedad: "2". Además seleccionaré el tipo como "dog". Cuando haga click en "Save Sickness" se indicará que el nombre no puede estar vacío.
 
 * **HU6** - Como veterinario quiero poder eliminar una enfermedad erradicada para mantener el listado actualizado. 
-  * Caso positivo: Como veterinario cuando haga click en "See Sicknesses" para una mascota de tipo "bird", encontraré una enfermedad llamada "Pájaro Loco"; al hacer click en "Delete" en la columna perteneciente a "Actions" la enfermedad será eliminada.
+  * Caso positivo: Como veterinario cuando haga click en "See Sicknesses" para una mascota de tipo "dog", encontraré una enfermedad llamada "Moquillo"; al hacer click en "Delete" en la columna perteneciente a "Actions" la enfermedad será eliminada.
   * Caso negativo: Como veterinario cuando introduzca una url de borrado para una enfermedad cuya id es inexistente como ésta: "http://localhost:8080/owners/*/pets/*/sicknesses/delete/40", no se eliminará ninguna enfermedad al no existir id.
 
 * **HU7** - Como propietario 
