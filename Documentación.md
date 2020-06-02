@@ -34,7 +34,7 @@ Se implementará un sistema web capaz de gestionar las vacunas y medicación de 
 * **HU8** - Como propietario
 quiero poder ver los detalles de una clínica
 para tener información sobre ella. 
-  * Caso positivo: Dado que el propietario quiere ver la información de la Veterinaria Nervion el servidor devuelve la información de dicha clínica.
+  * Caso positivo: Dado que el propietario quiere ver la información de la Veterinaria Nervion el servidor devolverá el nombre la clínica "Veterinaria Nervion", su dirección "Calle Juan 10" su e-mail "vetnervion@mail.com" y su telefono "	685123477", que todos los detalles de dicha clínica.
   * Caso negativo: Dado que el propietario quiere ver todos los detalles de la clínica Los Arcos. El servidor devuelve el nombre porque  no dispone de más información.
 
 * **HU9** - Como propietario 
@@ -43,7 +43,7 @@ quiero listar todos los productos de una clínica concreta para poder ver si hay
   * Caso negativo: Dado que el propietario quiere ver todos los productos de la clínica Los Arcos. El servidor devuelve una página que indica que no dispone de productos.
 
 * **HU10** - Como propietario quiero poder acceder a un producto de una clínica para poder ver sus detalles. 
-  * Caso positivo: Dado que el propietario quiere acceder a los detalles de Champu hidratante de la Veterinaria Nervion, cuando el usuario pinche en un producto entonces el usuario podrá ver los detalles.
+  * Caso positivo: Dado que el propietario quiere acceder a los detalles del Limpador bucal de la Veterinaria Nervion, cuando el usuario pinche en el producto podrá ver su precio "8.0" ,unidades de stock "100"y una description "contiene laminas masticables para mantener limpia la dentadura del perro".
   * Caso negativo: Dado que el propietario quiere acceder a los detalles de "Champú para gato" de la Veterinaria Winston Pet Cares, cuando el usuario pinche en el producto sólo verá el nombre porque no dispone de más información.
 
 * **HU11** - Como veterinario quiero añadir nuevas vacunas 
@@ -60,7 +60,7 @@ para poder combatir nuevas enfermedades.
   * Caso negativo:  Dado que el veterinario quiere modificar la vacuna C con campos incorrectos (Por ejemplo, el nombre vacío) y no grabará los cambios en el sistema.
 
 * **HU14** - Como administrador quiero añadir nuevas clínicas para mantener el listado actualizado.
-  * Caso positivo: Dado que el administrador quiere añadir la clinica Banini cuando le de clic en el botón "create" y rellene los detalles se guardará correctamente.
+  * Caso positivo: Dado que el administrador quiere añadir una clinica cuando le de clic en el botón "create" y rellene los detalles siguientes se guardará correctamente : nombre "clinica Banini", ciudad "Sevilla", e-mail "banini@mail.com", dirección "Calle Locura 5"y telefono "653214785".
   * Caso negativo:  Dado que el administrador quiere añadir una clinica dejando el campo nombre vacío no se guardará.
 
 * **HU15** - Como administrador quiero modificar los productos en stock 
