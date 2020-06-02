@@ -34,34 +34,34 @@ Se implementará un sistema web capaz de gestionar las vacunas y medicación de 
 * **HU8** - Como propietario
 quiero poder ver los detalles de una clínica
 para tener información sobre ella. 
-  * Caso positivo: Eduardo quiere ver la información de la Veterinaria Nervión y el servidor devuelve la información de dicha clínica.
-  * Caso negativo: Claudio quiere ver todos los detalles de la clínica Los Arcos. El servidor devuelve el nombre porque  no dispone de información.
+  * Caso positivo: Dado que el propietario quiere ver la información de la Veterinaria Nervion el servidor devuelve la información de dicha clínica.
+  * Caso negativo: Dado que el propietario quiere ver todos los detalles de la clínica Los Arcos. El servidor devuelve el nombre porque  no dispone de más información.
 
 * **HU9** - Como propietario 
 quiero listar todos los productos de una clínica concreta para poder ver si hay un producto que estoy buscando.
-  * Caso positivo: Jean quiere ver todas los productos que venden en la clínica Nervión. El servidor devuelve los productos de la clínica.
-  * Caso negativo: Claudio quiere ver todos los productos de la clínica Los Arcos. El servidor devuelve una página que indica que no dispone de productos.
+  * Caso positivo: Dado que el propietario quiere ver todas los productos que venden en la clinica Nervion. El servidor devuelve los productos de la clínica.
+  * Caso negativo: Dado que el propietario quiere ver todos los productos de la clínica Los Arcos. El servidor devuelve una página que indica que no dispone de productos.
 
 * **HU10** - Como propietario quiero poder acceder a un producto de una clínica para poder ver sus detalles. 
-  * Caso positivo: Dado que Ambrosio quiere acceder a los detalles de Champú hidratante de la Veterinaria Nervión, cuando el usuario pinche en un producto entonces el usuario podrá ver sus detalles.
-  * Caso negativo: Dado que Carlos quiere acceder a los detalles de "Champú para gato" de la Veterinaria Winston Pet Cares, cuando el usuario pinche en el producto sólo verá el nombre.
+  * Caso positivo: Dado que el propietario quiere acceder a los detalles de Champu hidratante de la Veterinaria Nervion, cuando el usuario pinche en un producto entonces el usuario podrá ver los detalles.
+  * Caso negativo: Dado que el propietario quiere acceder a los detalles de "Champú para gato" de la Veterinaria Winston Pet Cares, cuando el usuario pinche en el producto sólo verá el nombre porque no dispone de más información.
 
 * **HU11** - Como veterinario quiero añadir nuevas vacunas 
 para poder combatir nuevas enfermedades.
   * Caso positivo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles de la vacuna entonces se añade correctamente sin ningún tipo de problema.
-  * Caso negativo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles de la vacuna entonces se produce un error al dejar en blanco un campo.
+  * Caso negativo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles al dejar al menos un campo en blanco, se produce un error.
 
-* **HU12** - Como veterinario quiero eliminar las vacunas que están obsoletas.
-  * Caso positivo: Dado que el veterinario quiere eliminar la vacuna X que está obsoleta de la rabia, cuando pinche en el botón "delete" de dicha vacuna se eliminará.
-  * Caso negativo: Dado que el veterinario quiere eliminar la Vacuna Z, no lo borra porque no existe (poner url) 
+* **HU12** - Como veterinario quiero eliminar las vacunas que están obsoletas para tener una lista actualizada.
+  * Caso positivo: Dado que el veterinario quiere eliminar la vacuna A que es Otitis, cuando pinche en el botón "delete" de dicha vacuna se eliminará correctamente.
+  * Caso negativo: Dado que el veterinario quiere eliminar la vacuna con id 50 de la base de datos con la siguiente url: www.dp2.com/owners/*/pets/*/sicknesses/*/vaccines/50/delete, no lo borra porque no existe dicha vacuna.
 
 * **HU13** - Como veterinario quiero modificar las vacunas para que no se queden obsoletas.
-  * Caso positivo: Dado que el veterinario quiere modificar la vacuna A, pincha en la vacuna le da al botón "edit" hace la modificación correspondiente en los meses de dicha vacuna.
-  * Caso negativo:  Dado que el veterinario quiere modificar la vacuna B con campos incorrectos y no grabará los cambios en el sistema.
+  * Caso positivo: Dado que el veterinario quiere modificar la vacuna B, pincha en la vacuna le da al botón "edit" hace la modificación y se guarda correctamente.
+  * Caso negativo:  Dado que el veterinario quiere modificar la vacuna C con campos incorrectos (Por ejemplo, el nombre vacío) y no grabará los cambios en el sistema.
 
 * **HU14** - Como administrador quiero añadir nuevas clínicas para mantener el listado actualizado.
-  * Caso positivo: Dado que el administrador quiere añadir la clinica Banani cuando le de clic en el botón "create" y rellene los detalles se guardará correctamente.
-  * Caso negativo:  Dado que el administrador quiere añadir una clinica cuando deje vacio el campo nombre no se guardará
+  * Caso positivo: Dado que el administrador quiere añadir la clinica Banini cuando le de clic en el botón "create" y rellene los detalles se guardará correctamente.
+  * Caso negativo:  Dado que el administrador quiere añadir una clinica dejando el campo nombre vacío no se guardará.
 
 * **HU15** - Como administrador quiero modificar los productos en stock 
 para actualizarlos cuando sea necesario
