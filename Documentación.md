@@ -86,4 +86,4 @@ para descatalogarlos en caso necesario.
 
 * **HU20** - Como administrador quiero poder acceder a la lista completa de medicinas para poder revisarlas.
   * Caso positivo: Un administrador quiere ver la lista completa de medicinas, al pulsar en "Medicinas" aparece una lista con todos las medicinas disponibles en el servidor.
-  * Caso negativo: Un usuario diferente al administrador quiere acceder a la lista completa de medicinas, no aparece de ningún enlace que le derive a la lista de "Medicinas" de un administrador.
+  * Caso negativo: Un usuario diferente al administrador quiere acceder a la lista completa de medicinas, no aparece ningún enlace que le derive a la lista de "Medicinas" de un administrador.
