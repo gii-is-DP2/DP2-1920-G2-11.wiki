@@ -48,16 +48,16 @@ quiero listar todos los productos de una clínica concreta para poder ver si hay
 
 * **HU11** - Como veterinario quiero añadir nuevas vacunas 
 para poder combatir nuevas enfermedades.
-  * Caso positivo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles de la vacuna entonces se añade correctamente sin ningún tipo de problema.
-  * Caso negativo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles al dejar al menos un campo en blanco, se produce un error.
+  * Caso positivo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles de la vacuna,con nombre "Vacuna test", componentes "H1, Jk", meses 1 y enfermedad Listeriosis entonces se añade correctamente sin ningún tipo de problema.
+  * Caso negativo: Dado que el veterinario quiere añadir nuevas vacunas, cuando el veterinario introduce los detalles al dejar el nombre en blanco, se produce un error.
 
 * **HU12** - Como veterinario quiero eliminar las vacunas que están obsoletas para tener una lista actualizada.
-  * Caso positivo: Dado que el veterinario quiere eliminar la vacuna A que es Otitis, cuando pinche en el botón "delete" de dicha vacuna se eliminará correctamente.
+  * Caso positivo: Dado que el veterinario quiere eliminar la Vacuna A que es para la Otitis, cuando pinche en el botón "delete" de dicha vacuna se eliminará correctamente.
   * Caso negativo: Dado que el veterinario quiere eliminar la vacuna con id 50 de la base de datos con la siguiente url: www.dp2.com/owners/*/pets/*/sicknesses/*/vaccines/50/delete, no lo borra porque no existe dicha vacuna.
 
 * **HU13** - Como veterinario quiero modificar las vacunas para que no se queden obsoletas.
-  * Caso positivo: Dado que el veterinario quiere modificar la vacuna B, pincha en la vacuna le da al botón "edit" hace la modificación y se guarda correctamente.
-  * Caso negativo:  Dado que el veterinario quiere modificar la vacuna C con campos incorrectos (Por ejemplo, el nombre vacío) y no grabará los cambios en el sistema.
+  * Caso positivo: Dado que el veterinario quiere modificar la vacuna B, pincha en la vacuna le da al botón "edit" hace la modificación poniendo nombre "lalala", componentes "todos" y meses 12, se guardará correctamente.
+  * Caso negativo:  Dado que el veterinario quiere modificar la vacuna C con campos incorrectos (Por ejemplo, cambia el nombre a vacio) y no grabará los cambios en el sistema.
 
 * **HU14** - Como administrador quiero añadir nuevas clínicas para mantener el listado actualizado.
   * Caso positivo: Dado que el administrador quiere añadir una clinica cuando le de clic en el botón "create" y rellene los detalles siguientes se guardará correctamente : nombre "clinica Banini", ciudad "Sevilla", e-mail "banini@mail.com", dirección "Calle Locura 5"y telefono "653214785".
