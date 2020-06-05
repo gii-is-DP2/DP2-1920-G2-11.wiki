@@ -31,11 +31,11 @@ Se implementará un sistema web capaz de gestionar las vacunas y medicación de 
   * Caso positivo: Como veterinario cuando haga click en "See Sicknesses" para una mascota de tipo "cat", encontraré una enfermedad llamada "Otitis"; al hacer click en "Edit" en la columna perteneciente a "Actions" la enfermedad podrá ser modificada. Se cambiará el nombre de "Otitis" a "Enfermedad 1", la causa de "Parasitos(acaros), hongos, bacterias" a "Causa 1", los síntomas de "Inflamacion del conjunto auditivo, dolor, perdida de audicion" a "Sintoma 1", la gravedad se mantendrá en "2" y el tipo de mascota se modificará de "cat" a "dog". Cuando haga click en "Save Sickness" la enfermedad se actualizará correctamente.
   * Caso negativo: Como veterinario cuando haga click en "See Sicknesses" para una mascota de tipo "cat", encontraré una enfermedad llamada "Otitis"; al hacer click en "Edit" en la columna perteneciente a "Actions" la enfermedad podrá ser modificada. Se cambiará el nombre de "Otitis" a " ", la causa de "Parasitos(acaros), hongos, bacterias" a "Causa 1", los síntomas de "Inflamacion del conjunto auditivo, dolor, perdida de audicion" a "Sintoma 1", la gravedad se mantendrá en "2" y el tipo de mascota se modificará de "cat" a "dog". Cuando haga click en "Save Sickness" se indicará que el nombre no puede estar vacío.
 
-* **HU8** - Como propietario
+* **HU8** - Como usuario
 quiero poder ver los detalles de una clínica
 para tener información sobre ella. 
-  * Caso positivo: Dado que el propietario quiere ver la información de la Veterinaria Nervion el servidor devolverá el nombre la clínica "Veterinaria Nervion", su dirección "Calle Juan 10" su e-mail "vetnervion@mail.com" y su telefono "	685123477", que todos los detalles de dicha clínica.
-  * Caso negativo: Dado que el propietario quiere ver todos los detalles de la clínica Los Arcos. El servidor devuelve el nombre porque  no dispone de más información.
+  * Caso positivo: Dado que el usuario quiere ver la información de la Veterinaria Nervion el servidor devolverá el nombre la clínica "Veterinaria Nervion", su dirección "Calle Juan 10" su e-mail "vetnervion@mail.com" y su telefono "	685123477", que todos los detalles de dicha clínica.
+  * Caso negativo: Dado que el usuario quiere ver todos los detalles de la clínica Los Arcos. El servidor devuelve el nombre porque  no dispone de más información.
 
 * **HU9** - Como propietario 
 quiero listar todos los productos de una clínica concreta para poder ver si hay un producto que estoy buscando.
